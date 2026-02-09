@@ -1,0 +1,13 @@
+streamlit ==1.36.0
+pandas
+numpy
+scikit-learn
+plotly
+rapidfuzz
+sqlalchemy
+google-generativeai
+sounddevice
+pydub
+openai-whisper
+matplotlib
+ffmpeg-python
